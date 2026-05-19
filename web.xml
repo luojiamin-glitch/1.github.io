@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- Student Controller -->
+    <servlet>
+        <servlet-name>StudentController</servlet-name>
+        <servlet-class>com.exam.controller.StudentController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentController</servlet-name>
+        <url-pattern>/student/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Teacher Controller -->
+    <servlet>
+        <servlet-name>TeacherController</servlet-name>
+        <servlet-class>com.exam.controller.TeacherController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>TeacherController</servlet-name>
+        <url-pattern>/teacher/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Admin Controller -->
+    <servlet>
+        <servlet-name>AdminController</servlet-name>
+        <servlet-class>com.exam.controller.AdminController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AdminController</servlet-name>
+        <url-pattern>/admin/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- User Controller -->
+    <servlet>
+        <servlet-name>UserController</servlet-name>
+        <servlet-class>com.exam.controller.UserController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UserController</servlet-name>
+        <url-pattern>/user/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Exam Controller -->
+    <servlet>
+        <servlet-name>ExamController</servlet-name>
+        <servlet-class>com.exam.controller.ExamController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ExamController</servlet-name>
+        <url-pattern>/teacher/exams/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Question Controller -->
+    <servlet>
+        <servlet-name>QuestionController</servlet-name>
+        <servlet-class>com.exam.controller.QuestionController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>QuestionController</servlet-name>
+        <url-pattern>/teacher/questions</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>QuestionController</servlet-name>
+        <url-pattern>/teacher/questions/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Score Controller -->
+    <servlet>
+        <servlet-name>ScoreController</servlet-name>
+        <servlet-class>com.exam.controller.ScoreController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ScoreController</servlet-name>
+        <url-pattern>/student/grades/*</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ScoreController</servlet-name>
+        <url-pattern>/teacher/grades/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Answer Controller -->
+    <servlet>
+        <servlet-name>AnswerController</servlet-name>
+        <servlet-class>com.exam.controller.AnswerController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AnswerController</servlet-name>
+        <url-pattern>/student/answer/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Import Controller -->
+    <servlet>
+        <servlet-name>ImportController</servlet-name>
+        <servlet-class>com.exam.controller.ImportController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ImportController</servlet-name>
+        <url-pattern>/import</url-pattern>
+    </servlet-mapping>
+
+</web-app>
